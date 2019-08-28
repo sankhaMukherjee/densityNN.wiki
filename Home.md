@@ -7,6 +7,7 @@
 2. User Guide
     1. [lib](./lib)
     2. [Modules](./Modules)
+    3. [Tutorial](./tutorial)
 3. API
     1. [API Reference](https://sankhamukherjee.github.io/densityNN/index.html)
     2. [Index](https://sankhamukherjee.github.io/densityNN/genindex.html)
