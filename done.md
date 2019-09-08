@@ -1,5 +1,7 @@
 
-# The following topics are complete to different degrees...
+# Summary
+
+The following topics are complete to different degrees...
 
 ## Information Theory
 
