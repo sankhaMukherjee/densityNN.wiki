@@ -5,9 +5,9 @@
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
-| Rejection Sampling         | [1] Section 23.3  | [NBook](samp) |        | convert to library |
-| Importance Sampling        | [1] Section 23.4  | [NBook](samp) |        | convert to library |
-| MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](samp) |        | convert to library, study proposal distributions |
+| Rejection Sampling         | [1] Sec. 23.3  | [NBook](samp) |        | convert to library |
+| Importance Sampling        | [1] Sec. 23.4  | [NBook](samp) |        | convert to library |
+| MCMC (Metropolis-Hastings) | [1] Sec. 24.3  | [NBook](samp) |        | convert to library, study proposal distributions |
 
 
 ## References:
