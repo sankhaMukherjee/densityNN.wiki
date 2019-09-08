@@ -1,5 +1,7 @@
 <A few lines describing the project should go here>.
 
+A (cheat sheet)[https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/CheetSheet.ipynb] describing the main formulae is available.
+
 ## Overview
 1. Getting Started
     1. [Installation](./Installation)
