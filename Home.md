@@ -1,4 +1,4 @@
-<A few lines describing the project should go here>.
+This repository is designed to be a helpful guide to my own understanding of probabilistic machine learning. I shall be adding my experiments in this repo as I learn more about this topic, and in that sense, this is very much a growing document. Suggestions for improving this repo are more than welcome.
 
 A [cheat sheet](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/CheetSheet.ipynb) describing the main formulae for various concepts is available.
 
