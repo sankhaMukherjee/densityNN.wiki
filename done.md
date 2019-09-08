@@ -1,7 +1,7 @@
 
 # The following topics are complete to different degrees...
 
-## Divergences
+## Information Theory
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
