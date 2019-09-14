@@ -7,8 +7,8 @@ The following topics are complete to different degrees...
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
-| KL divergence (D_KL)       | [1] Section 2.8  | [NBook](KL-div-NB) |  [API](KL-div-API) \| [lib]([KL-div-lib])      |  |
-| D_KL Optimize normal dist. |                  | [NBook](KL-div-NB) |  [API](KL-div-API) \| [lib]([KL-div-lib])      | Optimize the mean and diagonal covariance matrix of a multivariate normal using the KL divergence |
+| KL divergence (D_KL)       | [1] Section 2.8  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/KL-divergence.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.utils.html#lib.density.utils.divergences.D_KL) \| [lib]([https://github.com/sankhaMukherjee/densityNN/blob/master/src/lib/density/utils/divergences.py])      |  |
+| D_KL Optimize normal dist. |                  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/KL-divergence.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.utils.html#lib.density.utils.divergences.D_KL) \| [lib]([https://github.com/sankhaMukherjee/densityNN/blob/master/src/lib/density/utils/divergences.py])      | Optimize the mean and diagonal covariance matrix of a multivariate normal using the KL divergence |
 
 
 
