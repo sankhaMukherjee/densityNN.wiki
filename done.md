@@ -16,17 +16,13 @@ The following topics are complete to different degrees...
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
-| Rejection Sampling         | [1] Section 23.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library |
+| Rejection Sampling         | [1] Section 23.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.sampling.html#lib.density.sampling.RejectionSampling.RejectionSamplerUniform) \| [lib](https://github.com/sankhaMukherjee/densityNN/blob/776d8abf82f5839ac8afd2af93cc538a240183ab/src/lib/density/sampling/RejectionSampling.py#L3)   | convert to library |
 | Importance Sampling        | [1] Section 23.4  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library |
 | MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library, study proposal distributions |
+
+
 
 
 ## References:
 
 1. Murphy K. P., Machine Learning: a Probabilistic Perspective,  ISBN-13: 978-0262018029, ISBN-10: 0262018020 
-
-[samp-NB]: https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb
-
-[KL-div-NB]: https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/KL-divergence.ipynb
-[KL-div-API]: https://sankhamukherjee.github.io/densityNN/lib.density.utils.html#lib.density.utils.divergences.D_KL
-[KL-div-lib]: https://github.com/sankhaMukherjee/densityNN/blob/master/src/lib/density/utils/divergences.py
