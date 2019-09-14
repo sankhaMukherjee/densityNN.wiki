@@ -16,9 +16,9 @@ The following topics are complete to different degrees...
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
-| Rejection Sampling         | [1] Section 23.3  | [NBook](samp-NB) |        | convert to library |
-| Importance Sampling        | [1] Section 23.4  | [NBook](samp-NB) |        | convert to library |
-| MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](samp-NB) |        | convert to library, study proposal distributions |
+| Rejection Sampling         | [1] Section 23.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library |
+| Importance Sampling        | [1] Section 23.4  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library |
+| MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library, study proposal distributions |
 
 
 ## References:
