@@ -18,7 +18,9 @@ The following topics are complete to different degrees...
 |----------------------------|-------------------|---------------|--------|----------|
 | Rejection Sampling         | [1] Section 23.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.sampling.html#lib.density.sampling.RejectionSampling.RejectionSamplerUniform) \| [lib](https://github.com/sankhaMukherjee/densityNN/blob/776d8abf82f5839ac8afd2af93cc538a240183ab/src/lib/density/sampling/RejectionSampling.py#L3)   |   |
 | Importance Sampling        | [1] Section 23.4  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) | [API](https://sankhamukherjee.github.io/densityNN/lib.density.integrate.html#lib-density-integrate-package) \| [lib](https://github.com/sankhaMukherjee/densityNN/blob/master/src/lib/density/integrate/importanceSampling.py)  |   |
-| MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |        | convert to library, study proposal distributions |
+| MCMC (Metropolis-Hastings) | [1] Section 24.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Sampling.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.sampling.html#lib.density.sampling.MCMC.MetropolisHastingsNormal) \| [lib](https://github.com/sankhaMukherjee/densityNN/blob/08ff5052998500ffd20d7c128c8b69016ed6aae7/src/lib/density/sampling/MCMC.py#L3)  | Study proposal distributions |
+
+
 
 
 ## References:
