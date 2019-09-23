@@ -11,6 +11,11 @@ The following topics are complete to different degrees...
 | D_KL Optimize normal dist. |                  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/KL-divergence.ipynb) |  [API](https://sankhamukherjee.github.io/densityNN/lib.density.utils.html#lib.density.utils.divergences.D_KL) \| [lib](https://github.com/sankhaMukherjee/densityNN/blob/master/src/lib/density/utils/divergences.py)      | Optimize the mean and diagonal covariance matrix of a multivariate normal using the KL divergence |
 
 
+## Linear Regression
+
+|  Topic                     | Reference         |  Notebook     |  links | comments |
+|----------------------------|-------------------|---------------|--------|----------|
+| Bayesian LR       | [1] Section 7.6  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Bayesian%20Inference%20for%20linear%20regression.ipynb) |      |  |
 
 ## Samplings and Inference
 
