@@ -15,7 +15,7 @@ The following topics are complete to different degrees...
 
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
-| Bayesian LR       | [1] Section 7.6  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Bayesian%20Inference%20for%20linear%20regression.ipynb) |      |  |
+| Bayesian LR       | [1] Section 7.6  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Bayesian%20Inference%20for%20linear%20regression.ipynb) |      | Complete the documentation and improve the Notebook |
 
 ## Samplings and Inference
 
