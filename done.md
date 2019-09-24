@@ -31,3 +31,4 @@ The following topics are complete to different degrees...
 ## References:
 
 1. Murphy K. P., Machine Learning: a Probabilistic Perspective,  ISBN-13: 978-0262018029, ISBN-10: 0262018020 
+2. Nando de Freitas, [Machine Learning 2013, Video Lectures](https://www.youtube.com/playlist?list=PLE6Wd9FR--EdyJ5lbFl8UuGjecvVw66F6)
