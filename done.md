@@ -22,7 +22,7 @@ The following topics are complete to different degrees...
 |  Topic                     | Reference         |  Notebook     |  links | comments |
 |----------------------------|-------------------|---------------|--------|----------|
 | Gaussian Process - basics       | [1] Section 15.1 - 15.2.3  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/Gaussian%20Processes.ipynb) |      | Complete the documentation and improve the Notebook, Generate an API |
-| Gaussian Process - Bayesian Optimization       | [2] Lecture 10  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/BayesianOptimization.ipynb) |      | Complete the documentation and improve the Notebook, Generate an API |
+| Gaussian Process - Bayesian Optimization       | [2] Lecture 10  | [NBook](https://github.com/sankhaMukherjee/densityNN/blob/master/notebooks/BayesianOptimization.ipynb) |      | Complete the documentation and improve the Notebook, Generate an API, Need to complete a new API |
 
 
 ## Samplings and Inference
